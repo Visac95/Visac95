@@ -2,78 +2,84 @@
 
 ## 🚀 About Me
 
-Software Engineering student focused on mobile and full-stack development.  
-I build practical applications using Flutter and JavaScript technologies.  
-Strong interest in clean architecture, logical problem-solving, and scalable systems.
+Software Engineering student (2nd semester) at Universidad Estatal de Milagro, Ecuador.  
+Focused on backend and full-stack development, with strong logical thinking and problem-solving skills.  
+
+I build practical applications using Flutter and JavaScript, emphasizing modular architecture, real-time data handling, and scalable structure.
 
 ---
 
 ## 📱 Main Project
 
-### Finance App (Flutter)
+### MoneyMove – Finance Management App (Flutter)
 
-Personal finance mobile application built with Flutter.
+Mobile application designed to help users track expenses, debts, savings, and shared financial management in real time.
+
+**Problem it solves:**
+Many people spend money without clearly knowing where it goes. MoneyMove provides structured tracking, statistics, and real-time financial visibility.
 
 **Tech Stack:**
 - Flutter
 - Dart
-- [State Management Used]
-- [Local Storage / API / Firebase if applicable]
+- Firebase Authentication
+- Cloud Firestore
+- SharedPreferences
+- Provider (state management)
+- Modular architecture
 
-**Highlights:**
-- Clean architecture approach
-- Organized folder structure
-- Scalable code design
-- APK available for testing
+**Core Features:**
+- User authentication
+- Real-time financial updates
+- Expense and income tracking
+- Debt and savings management
+- Shared finance tracking (business partner / family use case)
+- Graphs and financial statistics
+- Persistent local session handling
 
-🔗 Repository: [PUT_GITHUB_LINK_HERE]  
-🎥 Demo: [PUT_YOUTUBE_LINK_HERE]
+**Status:**
+In active development. Designed for future Play Store release.
 
----
-
-## 🧠 Other Projects
-
-### Tic Tac Toe with Logic Bot
-
-Turn-based game implementing decision logic and basic AI behavior.
-
-**Tech:**
-- [Language Used]
-- Game logic implementation
-- Conditional decision system
-
-🔗 Repository: [PUT_LINK_HERE]
+🔗 Repository: https://github.com/Visa95/money_move
 
 ---
 
 ## 💻 Technical Skills
 
-### Mobile
+### Mobile Development
 - Flutter
 - Dart
+- Firebase (Auth, Firestore)
+- Provider
+- Modular architecture
 
-### Web
-- JavaScript
-- React
-- Node.js
-- MongoDB
+### Web Development
+- HTML
+- CSS
+- JavaScript (Vanilla)
+
+### Backend & Data
+- Firestore (NoSQL data modeling)
+- Real-time database handling
+- Authentication flows
+- State management patterns
 
 ### Tools
 - Git
 - GitHub
-- REST APIs
+- REST concepts
 
 ---
 
-## 📈 Currently Learning
+## 🧠 Strengths
 
-- Advanced backend development
-- Software architecture patterns
-- Scalable application design
+- Strong logical reasoning
+- Structured problem solving
+- Clean modular organization
+- Real-time data handling
 
 ---
 
 ## 📫 Contact
 
-- LinkedIn: [PUT_LINKEDIN_LINK]
-- Email: [YOUR_EMAIL]
+- LinkedIn: www.linkedin.com/in/visac-studios-4836193b1
+- Email: visacstudios@gmail.com
