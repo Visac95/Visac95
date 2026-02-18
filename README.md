@@ -81,5 +81,5 @@ In active development. Designed for future Play Store release.
 
 ## 📫 Contact
 
-- LinkedIn: www.linkedin.com/in/visac-studios-4836193b1
+- LinkedIn: www.linkedin.com/in/samuel-ararat-castro-4836193b1
 - Email: visacstudios@gmail.com
