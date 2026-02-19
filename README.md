@@ -39,7 +39,7 @@ Many people spend money without clearly knowing where it goes. MoneyMove provide
 **Status:**
 In active development. Designed for future Play Store release.
 
-🔗 Repository: https://github.com/Visa95/money_move
+🔗 Repository: https://github.com/Visac95/money_move
 
 ---
 
